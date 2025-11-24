@@ -1,6 +1,6 @@
 pkgname=dolphin
-pkgver=25.08.2
-pkgrel=1
+pkgver=25.08.3
+pkgrel=2
 pkgdesc="KDE File Manager"
 arch=('x86_64')
 url="https://apps.kde.org/dolphin"
@@ -37,9 +37,8 @@ depends=(
     'kwidgetsaddons'
     'kwindowsystem'
     'kxmlgui'
-    'packagekit-qt'
-    'phonon'
     'qt6-qtbase'
+    'qt6-qtmultimedia'
     'solid'
 )
 makedepends=(
@@ -48,7 +47,7 @@ makedepends=(
     'kdoctools'
 )
 source=(https://download.kde.org/stable/release-service/${pkgver}/src/${pkgname}-${pkgver}.tar.xz)
-sha256sums=(06f4f1698f6407fd34b8c9b2103d91a21ccab6467485bb5fa23e23736ea66791)
+sha256sums=(1abd632ebe3837df5616216f69c3ca9f6240165f9f84502422203275eaa8ee09)
 
 build() {
     cd ${pkgname}-${pkgver}
